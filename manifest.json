@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Thumbnail Downloader",
+  "description": "유튜브 영상 페이지에서 우클릭으로 썸네일을 다운로드합니다.",
+  "version": "1.0.0",
+  "permissions": ["contextMenus", "downloads"],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://youtu.be/*",
+    "https://i.ytimg.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
